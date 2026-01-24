@@ -524,6 +524,39 @@ border-radius: 13px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* ظل خفيف يخليها بارزة */
 }
 
+
+.map-container {
+    position: relative;
+    width: 100%;
+    max-width: 1100px; /* أقصى عرض للكمبيوتر */
+    margin: 0 auto;
+    border-radius: 20px; /* حواف دائرية فخمة */
+    overflow: hidden; /* عشان الخريطة متطلعش بره الحواف الدائرية */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* ظل خفيف */
+    border: 5px solid white; /* إطار أبيض يحدد الخريطة */
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+}
+
+/* تعديلات الموبايل */
+@media (max-width: 768px) {
+    .map-container {
+        border-radius: 15px;
+        height: 350px; /* تقليل الارتفاع في الموبايل عشان متبقاش طويلة أوي */
+    }
+    
+    .map-container iframe {
+        height: 100%;
+    }
+    
+    .map-title h2 {
+        font-size: 20px;
+    }
+}
+
 /* =========================================
    9. التذييل (Footer)
    ========================================= */
