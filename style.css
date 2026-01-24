@@ -423,6 +423,17 @@ border-radius: 13px;
     border-radius: 5px;
 }
 
+.contact-form button{
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover{
+    background-color: #095191;
+}
+
 .contact-form input, 
 .contact-form textarea input{
     color:#333;
@@ -431,8 +442,8 @@ border-radius: 13px;
 }
 
 /* التركيز عند الكتابة في المدخلات */
-.contact-form input:focus, 
-.contact-form textarea:focus {
+.contact-form input, 
+.contact-form textarea {
     font-weight: 800;
     color: var(--light-blue); /* أو white إذا كانت الخلفية غامقة */
     background-color: #fff;   /* تغيير الخلفية لتمييز مكان الكتابة */
@@ -441,6 +452,7 @@ border-radius: 13px;
     color: #1a1b29;  
     font-size: 17px;         /* حذف الإطار الافتراضي للمتصفح */
     box-shadow: 0 0 10px rgba(26, 123, 209, 0.2); /* ظل خفيف يعطي شكل جمالي */
+    border-radius: 10px;
 }
 /* رسالة النجاح - نسخة متجاوبة */
 .success-popup {
