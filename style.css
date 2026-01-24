@@ -552,3 +552,73 @@ footer {
 }
 
 }
+
+
+/* --- قسم أيقونات التواصل الدائرية --- */
+
+.social-circles {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.circle-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(255, 255, 255, 0.1); /* خلفية شفافة بسيطة في البداية */
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%; /* لجعلها دائرية تماماً */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* تأثير عند الوقوف بالماوس (Hover) */
+.circle-icon:hover {
+    transform: translateY(-8px); /* تطلع لفوق شوية */
+    background: white; /* تتحول لبيضاء */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ألوان الأيقونات عند التفاعل */
+.circle-icon.whatsapp:hover {
+    color: #25d366; /* لون الواتساب */
+    border-color: #25d366;
+}
+
+.circle-icon.telegram:hover {
+    color: #0088cc; /* لون التليجرام */
+    border-color: #0088cc;
+}
+
+.circle-icon.facebook:hover {
+    color: #007bff; /* لون الاتصال */
+    border-color: #007bff;
+}
+
+/* حركة دوران بسيطة للأيقونة جوه الدائرة */
+.circle-icon:hover i {
+    transition: 0.5s;
+}
+
+/* --- تعديلات الموبايل (Responsive) --- */
+@media (max-width: 768px) {
+    .social-circles {
+        justify-content: center; /* توسيط الأيقونات في نص الشاشة */
+        gap: 25px;
+    }
+
+    .circle-icon {
+        width: 65px; /* نكبر الدائرة شوية في الموبايل عشان سهولة الضغط */
+        height: 65px;
+        font-size: 28px;
+        background: rgba(255, 255, 255, 0.15); /* نوضحها أكتر في الموبايل */
+    }
+}
