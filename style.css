@@ -60,7 +60,7 @@ p {
 
 /* media special Start navbar*/
 .header {
-  height: 100px;
+  height: 110px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -154,6 +154,7 @@ border-radius: 13px;
     padding: 0 3rem;
     opacity: 0;
     transition: 0.3s ease;
+    margin-top: 2rem;
   }
 
   .navbar.active {
@@ -290,17 +291,55 @@ border-radius: 13px;
     transform: translateY(-10px);
 }
 
-.service-card h3{
-    font-size: 30px;
-    font-weight: 700;
-    font-family: sans-serif;
-    margin-bottom: 16px;
+
+
+/* تنسيق الحاوية الكبيرة */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
 }
 
-.service-card p{
-    color: #1a7bd1;
-    font-size: 17px;
-    font-weight: 600;
+/* تنسيق الكارت الواحد */
+.service-card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+/* تأثير عند الوقوف بالماوس */
+.service-card:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid var(--light-blue);
+}
+
+/* تنسيق الأيقونة */
+.service-card i {
+    font-size: 50px; /* حجم الأيقونة */
+    color: var(--light-blue);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+/* تنسيق العناوين (H3) */
+.service-card h3 {
+    font-size: 27px; /* حجم الخط للعنوان */
+    margin-bottom: 15px;
+    color: var(--dark-gray);
+    font-family: 'Oswald', sans-serif;
+}
+
+/* تنسيق النص (P) */
+.service-card p {
+    font-size: 17px; /* حجم الخط للنص */
+    line-height: 1.8;
+    color: #1a1b29;
+    font-weight: 500;
 }
 
 /* =========================================
@@ -389,4 +428,15 @@ footer {
     background: var(--footer-bg);
     color: #fff;
     font-size: 14px;
+}
+
+
+@media (max-width:800px){
+  .header{
+    height: 120px;
+  }
+
+  .navbar{
+    margin-top: 2.4rem;
+  }
 }
