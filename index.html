@@ -91,28 +91,38 @@
             <strong>- سارة حسن</strong>
         </div>
     </section>
-
-    <section id="contact">
-        <div class="contact-container">
-            <div>
-                <h2 style="font-family: Oswald; margin-bottom: 20px;">تواصل معنا</h2>
-                <p style="color: #ccc;">العنوان: بني سليمان الحي 5</p>
-                <p style="color: #ccc;">الهاتف: 01128659415</p>
-                <p style="color: #ccc;">الإيميل: mohamedeng747@gmail.com</p>
-            </div>
-            <div class="contact-form">
-                <input type="text" placeholder="الاسم بالكامل">
-                <input type="number" placeholder="رقم الهاتف">
-                <input type="number" placeholder="العمر">
-                <textarea rows="5" placeholder="رسالتك أو تفاصيل الحالة"></textarea>
-                <button class="btn" style=" width: 100%;">إرسال الطلب</button>
-            </div>
+<div class="map-container">
+   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1036.8046000832155!2d31.10328092620195!3d29.06488185630645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145a25dfdac2ceb3%3A0x7d3f039eba745ca0!2z2YXYs9iq2LTZgdmKINio2YbZiiDYs9mI2YrZgSDYp9mE2LnYp9mF!5e0!3m2!1sar!2seg!4v1769282979616!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+   <section id="contact">
+    <div class="contact-container">
+        <div>
+            <h2 style="font-family: Oswald; margin-bottom: 20px;">تواصل معنا</h2>
+            <p style="color: white; margin-bottom: 7px;">العنوان: بني سليمان الحي 5</p>
+            <p style="color: white;  margin-bottom: 7px;">الهاتف: 01128659415</p>
+            <p style="color: white;">الإيميل: mohamedeng747@gmail.com</p>
         </div>
-    </section>
+        
+        <form id="telegramForm" class="contact-form">
+            <input type="text" name="اسم_المريض" placeholder="الاسم بالكامل" required>
+            <input type="number" name="رقم_الهاتف" placeholder="رقم الهاتف" required>
+            <input type="number" name="العمر" placeholder="العمر">
+            <textarea name="تفاصيل_الحالة" rows="5" placeholder="رسالتك أو تفاصيل الحالة"></textarea>
+            
+            <button type="submit" id="submitBtn" class="btn" style="width: 100%;">إرسال الطلب</button>
+            
+            <div id="status" style="margin-top: 10px; color: #4caf50; text-align: center;"></div>
+        </form>
+    </div>
+</section>
 
     <footer>
         <p style="color: white;">تم التطوير بواسطة محمد سامي © 2026</p>
     </footer>
+    <div id="successPopup" class="success-popup">
+    <i class="fas fa-check-circle"></i>
+    <span>تم إرسال بياناتك بنجاح يا دكتور!</span>
+</div>
 <script src="main.js"></script>
 </body>
 </html>

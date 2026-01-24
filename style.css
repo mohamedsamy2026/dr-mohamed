@@ -67,7 +67,12 @@ p {
   padding: 0 5rem;
   color: #333;
   font-size: 23px;
+  position: fixed;
+  width: 100%;
   font-weight: 600;
+      z-index: 99999; 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* عشان يشتغل على كل المتصفحات */
   
 }
 
@@ -107,8 +112,26 @@ p {
   .header {
     padding: 0 3rem;
     position: relative;
+      position: fixed;
+
   }
 
+  .header{
+            backdrop-filter: blur(0px) !important;
+        -webkit-backdrop-filter: blur(0px) !important;
+  }
+  .header:has(.navbar.active) {
+        backdrop-filter: blur(15px) !important;
+        -webkit-backdrop-filter: blur(15px) !important;
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+.contact-form{
+order: 1;
+}
+
+.contact-container > div:first-child{
+    order: 2;
+}
   .humburger {
     display: block;
     cursor: pointer;
@@ -260,7 +283,7 @@ border-radius: 13px;
    ========================================= */
 #services {
     background-color: var(--bg-newsletter);
-    padding: 90px 30px;
+    padding: 90px 30px 40px;
     text-align: center;
     border-radius: 10px;
 }
@@ -346,7 +369,7 @@ border-radius: 13px;
    7. آراء العملاء (Testimonials)
    ========================================= */
 #testimonials {
-    padding: 80px 20px;
+    padding: 80px 20px 0;
     text-align: center;
     max-width: 1200px;
     margin: auto;
@@ -419,6 +442,72 @@ border-radius: 13px;
     font-size: 17px;         /* حذف الإطار الافتراضي للمتصفح */
     box-shadow: 0 0 10px rgba(26, 123, 209, 0.2); /* ظل خفيف يعطي شكل جمالي */
 }
+/* رسالة النجاح - نسخة متجاوبة */
+.success-popup {
+    position: fixed;
+    top: -200px; /* مخفية فوق */
+    right: 30px;
+    background: #28a745;
+    color: white;
+    padding: 20px 30px;
+    width: auto;
+    max-width: 90%; /* عشان م تخرجش بره شاشة الموبايل */
+    min-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    z-index: 99999;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: 600;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    direction: rtl;
+    font-size: 20px; /* حجم متوازن */
+}
+
+.success-popup.show {
+    top: 30px; 
+}
+
+/* تعديلات خاصة للموبايل فقط */
+@media (max-width: 768px) {
+    .success-popup {
+        right: 5%;
+        left: 5%; /* عشان تيجي في نص الشاشة بالظبط */
+        min-width: unset;
+        width: 90%;
+        font-size: 18px; /* نصغر الخط شوية للموبايل */
+        padding: 15px 20px;
+        top: -150px;
+    }
+    
+    .success-popup.show {
+        top: 20px;
+    }
+}
+
+
+
+.map-container {
+    width: 100%;
+    height: 600px; /* لازم طول محدد */
+    margin: 40px 0; /* مسافة فوق وتحت الخريطة */
+    display: flex;
+    justify-content: center; /* بيخلي الخريطة في نص الـ div بالظبط */
+    background-color: #c4e1fa;
+    padding: 2rem;
+}
+
+.map-container iframe {
+    width: 100%; /* ده اللي بيسيب مسافة من الأجناب (5% يمين و 5% شمال) */
+    height: 100%;
+    border: none;
+    border-radius: 20px; /* عشان الحواف تكون دائرية وشكلها مودرن */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* ظل خفيف يخليها بارزة */
+}
+
 /* =========================================
    9. التذييل (Footer)
    ========================================= */
@@ -439,4 +528,15 @@ footer {
   .navbar{
     margin-top: 2.4rem;
   }
+}
+
+@media (max-width:500px){
+.services-container{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
 }
