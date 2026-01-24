@@ -3,133 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>عيادة الدكتور | رعاية طبية متميزة</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>عيادة الدكتور | محمد عبد الرحيم</title>
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&family=Oswald:wght@200..700&display=swap" rel="stylesheet"> -->
     
-    <style>
-        /* المتغيرات الخاصة بك */
-        :root {
-            --light-blue: #1a7bd1;
-            --dark-gray: #2c2d3f;
-            --light-gray: #757575;
-            --bg-white: #f6f6f6;
-            --bg-newsletter: #edf2ff;
-        }
 
-        /* الإعدادات العامة */
-        * {
-            padding: 0;
-            margin: 0;
-            box-sizing: border-box;
-            font-family: "Open Sans", sans-serif;
-            scroll-behavior: smooth;
-        }
+       <!-- Library fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-        body {
-            background-color: var(--bg-white);
-            color: var(--dark-gray);
-            line-height: 1.6;
-        }
-
-        ul { list-style: none; }
-        a { text-decoration: none; }
-        p { font-size: 16px; color: var(--light-gray); }
-        .btn {
-            background-color: var(--light-blue);
-            color: white;
-            padding: 12px 25px;
-            border-radius: 5px;
-            font-weight: bold;
-            display: inline-block;
-            transition: 0.3s;
-            border: none;
-            cursor: pointer;
-        }
-        .btn:hover { background-color: var(--dark-gray); }
-
-        /* 1. Header */
-        header {
-            width: 100%;
-            background: #fff;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        .navbar {
-            max-width: 1200px;
-            margin: auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 20px;
-        }
-        .logo { font-family: "Oswald", sans-serif; font-size: 24px; color: var(--light-blue); font-weight: bold; }
-        .nav-links { display: flex; }
-        .nav-links li a {
-            margin: 0 15px;
-            color: var(--dark-gray);
-            font-weight: 600;
-            transition: 0.3s;
-        }
-        .nav-links li a:hover { color: var(--light-blue); }
-
-        /* 2. Home Section (Width 100%) */
-        #home {
-            width: 100%;
-            height: 90vh;
-            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('https://img.freepik.com/free-photo/doctor-offering-medical-teleconsultation_23-2149329007.jpg');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 0 20px;
-        }
-        #home h1 { font-family: "Oswald", sans-serif; font-size: 3rem; margin-bottom: 20px; }
-
-        /* 3. About Section */
-        #about { padding: 80px 20px; max-width: 1200px; margin: auto; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
-        .about-text { flex: 1; min-width: 300px; }
-        .about-img { flex: 1; min-width: 300px; text-align: center; }
-        .about-img img { width: 100%; border-radius: 15px; box-shadow: 10px 10px var(--light-blue); }
-
-        /* 4. Services Section */
-        #services { background-color: var(--bg-newsletter); padding: 80px 20px; text-align: center; }
-        .section-title { font-family: "Oswald", sans-serif; font-size: 2rem; margin-bottom: 40px; }
-        .services-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1200px; margin: auto; }
-        .service-card { background: #fff; padding: 30px; border-radius: 10px; transition: 0.3s; }
-        .service-card:hover { transform: translateY(-10px); }
-        .service-card i { font-size: 40px; color: var(--light-blue); margin-bottom: 15px; }
-
-        /* 5. Testimonials */
-        #testimonials { padding: 80px 20px; text-align: center; max-width: 1200px; margin: auto; }
-        .review-box { background: #fff; border-right: 5px solid var(--light-blue); padding: 20px; margin: 20px; font-style: italic; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
-
-        /* 6. Contact Section */
-        #contact { padding: 80px 20px; background: var(--dark-gray); color: #fff; }
-        .contact-container { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
-        .contact-form input, .contact-form textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: none; border-radius: 5px; }
-
-        footer { text-align: center; padding: 20px; background: #1a1b29; color: #fff; font-size: 14px; }
-    </style>
+    <!-- icons -->
+    <link rel="shortcut icon" href="img/BKR.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header id="header">
-        <div class="navbar">
-            <div class="logo">DR. CLINIC</div>
-            <ul class="nav-links">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#about">عن الدكتور</a></li>
-                <li><a href="#services">الخدمات</a></li>
-                <li><a href="#testimonials">آراء المرضى</a></li>
-                <li><a href="#contact">اتصل بنا</a></li>
-            </ul>
-        </div>
+     <header class="header">
+      <div class="logo"><a href="#home"><img src="img/Gemini_Generated_Image_jmgfs2jmgfs2jmgf.png" alt="Mohamed"></a></div>
+      <div class="humburger">
+        <i class="fa-solid fa-bars active"></i>
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home">الصفحه الرئيسيه</a></li>
+          <li><a href="#about">عن الدكتور</a></li>
+          <li><a href="#testimonials">ماذا يقول مرضانا؟</a></li>
+          <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
     </header>
 
     <section id="home">
@@ -143,13 +45,18 @@
 
     <section id="about">
         <div class="about-img">
-            <img src="https://img.freepik.com/free-photo/portrait-smiling-handsome-male-doctor-man_171337-5055.jpg" alt="Doctor">
+            <img src="img/BKR.png" alt="Doctor">
         </div>
         <div class="about-text">
             <h2 class="section-title">من هو الدكتور؟</h2>
-            <p>الدكتور أحمد محمد، استشاري بخبرة تزيد عن 15 عاماً في الطب الباطني. حاصل على الزمالة البريطانية وعضو في جمعية القلب الأمريكية. هدفنا دائماً تقديم حياة صحية أفضل للمرضى.</p>
-            <br>
-            <a href="#" class="btn">قراءة المزيد</a>
+<p>
+    الدكتور محمد عبد الرحيم، بخبرة تزيد عن 5 سنوات في الطب الجراحي وعضو في جمعية القلب المصرية. 
+    هدفنا دائماً تقديم حياة صحية أفضل للمرضى.
+    <br><br>
+    نعتمد على أحدث التقنيات الجراحية لضمان أعلى نسب النجاح وأسرع فترة استشفاء ممكنة. 
+    نؤمن بأن الرعاية الصحية المتكاملة تبدأ من التشخيص الدقيق والمتابعة المستمرة.
+</p>
+            <a href="#testimonials" class="btn">قراءة المزيد</a>
         </div>
     </section>
 
@@ -174,11 +81,11 @@
     <section id="testimonials">
         <h2 class="section-title">ماذا يقول مرضانا؟</h2>
         <div class="review-box">
-            <p>"تجربة ممتازة، الدكتور مهتم جداً بالتفاصيل والعيادة في قمة النظافة والترتيب."</p>
+            <p>تجربة ممتازة، الدكتور مهتم جداً بالتفاصيل والعيادة في قمة النظافة والترتيب.</p>
             <strong>- محمد علي</strong>
         </div>
         <div class="review-box">
-            <p>"أفضل عيادة تعاملت معها، الالتزام بالمواعيد هو أكثر ما يميزهم."</p>
+            <p>أفضل عيادة تعاملت معها، الالتزام بالمواعيد هو أكثر ما يميزهم.</p>
             <strong>- سارة حسن</strong>
         </div>
     </section>
@@ -187,22 +94,23 @@
         <div class="contact-container">
             <div>
                 <h2 style="font-family: Oswald; margin-bottom: 20px;">تواصل معنا</h2>
-                <p style="color: #ccc;">العنوان: القاهرة، حي المعادي، شارع 9</p>
-                <p style="color: #ccc;">الهاتف: 0123456789</p>
-                <p style="color: #ccc;">الإيميل: info@clinic.com</p>
+                <p style="color: #ccc;">العنوان: بني سليمان الحي 5</p>
+                <p style="color: #ccc;">الهاتف: 01128659415</p>
+                <p style="color: #ccc;">الإيميل: mohamedeng747@gmail.com</p>
             </div>
             <div class="contact-form">
                 <input type="text" placeholder="الاسم بالكامل">
-                <input type="email" placeholder="البريد الإلكتروني">
+                <input type="number" placeholder="رقم الهاتف">
+                <input type="number" placeholder="العمر">
                 <textarea rows="5" placeholder="رسالتك أو تفاصيل الحالة"></textarea>
-                <button class="btn" style="width: 100%;">إرسال الطلب</button>
+                <button class="btn" style=" width: 100%;">إرسال الطلب</button>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2024 جميع الحقوق محفوظة لعيادة الدكتور - تصميمك الخاص</p>
+        <p style="color: white;">تم التطوير بواسطة محمد سامي © 2026</p>
     </footer>
-
+<script src="main.js"></script>
 </body>
 </html>

@@ -1,0 +1,392 @@
+
+/* libarary Font Size */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+/* =========================================
+   1. المتغيرات (CSS Variables)
+   تسهل التعديل على الألوان في مكان واحد
+   ========================================= */
+:root {
+    --light-blue:     #1a7bd1;
+    --dark-gray:      #2c2d3f;
+    --light-gray:     #757575;
+    --bg-white:       #f6f6f6;
+    --bg-newsletter:  #edf2ff;
+    --footer-bg:      #1a1b29;
+}
+
+/* =========================================
+   2. الإعدادات العامة (Reset & Base Styles)
+   ========================================= */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-white);
+    color: var(--dark-gray);
+    line-height: 1.6;
+}
+
+
+ul { list-style: none; }
+a  { text-decoration: none; }
+
+p { 
+    font-size: 16px; 
+    color: var(--light-gray); 
+}
+
+/* الأزرار المشتركة */
+.btn {
+    background-color: var(--light-blue);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--dark-gray);
+}
+
+
+/* media special Start navbar*/
+.header {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5rem;
+  color: #333;
+  font-size: 23px;
+  font-weight: 600;
+  
+}
+
+.logo img{
+  max-width: 100px;
+  border-radius: 50%;
+    margin-top: 20px;
+
+}
+
+.humburger {
+  display: none;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 20px;
+  transition: all 0.3s 
+  ease;
+}
+
+.navbar ul li a:hover{
+    color:#9cc303 ;
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 0 3rem;
+    position: relative;
+  }
+
+  .humburger {
+    display: block;
+    cursor: pointer;
+    font-size: 25px;
+    width: 45px;
+    height: 45px;
+    position: relative;
+  }
+
+  .humburger i {
+    position: absolute;
+    inset: 0;
+    /* left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0; */
+    margin: auto;
+    width: max-content;
+    height: max-content;
+    opacity: 0;
+    transition: 0.3s ease;
+font-size: 24px;
+color: white;
+background-color: #1a7bd1;
+padding: 13px;
+transition: all 0..3s ease;
+border-radius: 13px;
+  }
+
+
+
+  .humburger i.active {
+    opacity: 1;
+    transform: rotate(180deg);
+  }
+
+  .navbar {
+    position: absolute;
+    background-color: rgb(19, 86, 201);
+    top: 80px;
+    left: 0;
+    width: 100%;
+    padding: 0 3rem;
+    opacity: 0;
+    transition: 0.3s ease;
+  }
+
+  .navbar.active {
+    opacity: 1;
+  }
+
+  .navbar ul {
+    display: block;
+  }
+
+  .navbar ul li {
+    margin: 20px 0;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 10px;
+  }
+
+  .navbar ul li:last-child {
+    border-bottom: none;
+  }
+
+  .navbar ul li a {
+    margin: 0;
+    color: white;
+  }
+}
+
+
+
+/* media special End  navbar*/
+
+/* =========================================
+   4. القسم الرئيسي (Home/Hero Section)
+   ========================================= */
+#home {
+    width: 100%;
+    height: 90vh;
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+                url('https://img.freepik.com/free-photo/doctor-offering-medical-teleconsultation_23-2149329007.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+#home h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+#home p{
+    color: black;
+    font-weight: 500;
+    max-width: 400px;
+    margin:15px auto;
+    font-size: 18px;
+}
+/* =========================================
+   5. من نحن (About Section)
+   ========================================= */
+#about {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text p{
+  color: #333;
+  font-weight: 500;
+  font-size: 17.5px;
+  margin-bottom: 1.2rem;
+}
+
+.about-img {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.about-img img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 5px 5px var(--light-blue);
+}
+
+/* =========================================
+   6. الخدمات (Services Section)
+   ========================================= */
+#services {
+    background-color: var(--bg-newsletter);
+    padding: 90px 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.section-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 3.2rem;
+    margin-bottom: 40px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card h3{
+    font-size: 30px;
+    font-weight: 700;
+    font-family: sans-serif;
+    margin-bottom: 16px;
+}
+
+.service-card p{
+    color: #1a7bd1;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* =========================================
+   7. آراء العملاء (Testimonials)
+   ========================================= */
+#testimonials {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.review-box {
+    background: #fff;
+    border-right: 5px solid var(--light-blue); /* تمييز جمالي جهة اليمين */
+    padding: 20px;
+    margin: 20px;
+    font-style: italic;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+
+.review-box p{
+    color: #1a7bd1;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.review-box strong{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* =========================================
+   8. التواصل (Contact Section)
+   ========================================= */
+#contact {
+    padding: 80px 20px;
+    background: var(--dark-gray);
+    color: #fff;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-form input, 
+.contact-form textarea input{
+    color:#333;
+    font-weight: 600;
+
+}
+
+/* التركيز عند الكتابة في المدخلات */
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    font-weight: 800;
+    color: var(--light-blue); /* أو white إذا كانت الخلفية غامقة */
+    background-color: #fff;   /* تغيير الخلفية لتمييز مكان الكتابة */
+    border: 3px solid #333; /* إطار ملون بدلاً من الحذف الكامل */
+    outline: none; 
+    color: #1a1b29;  
+    font-size: 17px;         /* حذف الإطار الافتراضي للمتصفح */
+    box-shadow: 0 0 10px rgba(26, 123, 209, 0.2); /* ظل خفيف يعطي شكل جمالي */
+}
+/* =========================================
+   9. التذييل (Footer)
+   ========================================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--footer-bg);
+    color: #fff;
+    font-size: 14px;
+}
