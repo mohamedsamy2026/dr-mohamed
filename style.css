@@ -80,7 +80,12 @@ p {
   max-width: 100px;
   border-radius: 50%;
     margin-top: 20px;
+    transition: all 0.4s ease;
 
+}
+
+.logo img:hover{
+    transform: scale(1.1);
 }
 
 .humburger {
@@ -95,7 +100,7 @@ p {
 }
 
 .navbar ul li a {
-  color: #333;
+  color: #0088cc;
   text-decoration: none;
   font-size: 20px;
   font-weight: 500;
@@ -453,10 +458,16 @@ border-radius: 13px;
     background-color: #fff;   /* تغيير الخلفية لتمييز مكان الكتابة */
     border: 3px solid #333; /* إطار ملون بدلاً من الحذف الكامل */
     outline: none; 
-    color: #1a1b29;  
-    font-size: 17px;         /* حذف الإطار الافتراضي للمتصفح */
+    color: #1a1b29; 
+    font-size: 16px; 
     box-shadow: 0 0 10px rgba(26, 123, 209, 0.2); /* ظل خفيف يعطي شكل جمالي */
     border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    input, textarea {
+        font-size: 16px !important; /* بيمنع الموبايل إنه يعمل زووم ويحرك الصفحة */
+    }
 }
 /* رسالة النجاح - نسخة متجاوبة */
 .success-popup {
@@ -528,7 +539,7 @@ border-radius: 13px;
 .map-container {
     position: relative;
     width: 100%;
-    max-width: 1100px; /* أقصى عرض للكمبيوتر */
+    max-width: 1300px; /* أقصى عرض للكمبيوتر */
     margin: 0 auto;
     border-radius: 20px; /* حواف دائرية فخمة */
     overflow: hidden; /* عشان الخريطة متطلعش بره الحواف الدائرية */
@@ -545,7 +556,6 @@ border-radius: 13px;
 @media (max-width: 768px) {
     .map-container {
         border-radius: 15px;
-        height: 350px; /* تقليل الارتفاع في الموبايل عشان متبقاش طويلة أوي */
     }
     
     .map-container iframe {
@@ -657,5 +667,43 @@ footer {
         height: 65px;
         font-size: 28px;
         background: rgba(255, 255, 255, 0.15); /* نوضحها أكتر في الموبايل */
+    }
+}
+
+
+
+
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: white; /* غير اللون حسب خلفية موقعك */
+}
+
+.form-title i {
+    font-size: 35px;
+    color: #007bff; /* لون أزرق طبي */
+    margin-bottom: 10px;
+}
+
+.form-title h3 {
+    font-size: 27px;
+    font-family: 'Oswald', sans-serif;
+    margin-bottom: 7px;
+    text-transform: uppercase;
+}
+
+.form-title p {
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+}
+
+/* تعديل للموبايل */
+@media (max-width: 768px) {
+    .form-title h3 {
+        font-size: 20px;
+    }
+    .form-title p {
+        font-size: 13px;
     }
 }
