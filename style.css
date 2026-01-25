@@ -448,7 +448,7 @@ border-radius: 13px;
 
 
 .contact-form input{
-    padding: 17px;
+    padding: 20px;
 }
 /* التركيز عند الكتابة في المدخلات */
 .contact-form input, 
@@ -705,5 +705,33 @@ footer {
     }
     .form-title p {
         font-size: 13px;
+    }
+}
+
+
+
+
+
+
+/* لما المريض يضغط على أي Input، الـ Navbar المفتوحة تختفي فوراً */
+body:has(input:focus) .navbar, 
+body:has(textarea:focus) .navbar {
+    display: none !important; 
+}
+
+/* تعديل الـ Navbar عشان متعملش زحمة في الموبايل */
+@media (max-width: 900px) {
+    .navbar {
+        /* بدلاً من opacity: 0 استخدم display: none */
+        display: none; 
+        height: 0;
+        overflow: hidden;
+    }
+
+    .navbar.active {
+        display: block; /* تظهر بس لما نضغط على الهامبرجر */
+        height: auto;
+        max-height: 80vh; /* متخليهاش تاخد الصفحة كلها */
+        overflow-y: auto;
     }
 }
