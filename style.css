@@ -448,7 +448,7 @@ border-radius: 13px;
 
 
 .contact-form input{
-    padding: 16px;
+    padding: 17px;
 }
 /* التركيز عند الكتابة في المدخلات */
 .contact-form input, 
@@ -466,7 +466,7 @@ border-radius: 13px;
 
 @media (max-width: 768px) {
     input, textarea {
-        font-size: 16px !important; /* بيمنع الموبايل إنه يعمل زووم ويحرك الصفحة */
+        font-size: 12px !important; /* بيمنع الموبايل إنه يعمل زووم ويحرك الصفحة */
     }
 }
 /* رسالة النجاح - نسخة متجاوبة */
